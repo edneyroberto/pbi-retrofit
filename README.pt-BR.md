@@ -155,6 +155,15 @@ Todos seguem a mesma regra: o assistente escreve o layout, a ferramenta valida e
   interna deles não é convertida.
 - A prévia é um wireframe, não a renderização real. Confira sempre no Power BI Desktop.
 
+## Quem contribui
+
+Obrigado a todos que ajudam o pbi-retrofit a crescer:
+
+- [@VENKATESH7569](https://github.com/VENKATESH7569): checagens do `audit` para slicers sincronizados
+  só em algumas páginas ([#23](https://github.com/edneyroberto/pbi-retrofit/pull/23)) e para botões sem ação ([#24](https://github.com/edneyroberto/pbi-retrofit/pull/24)).
+
+Quer ajudar? Escolha um item do [roadmap](ROADMAP.pt-BR.md) e leia o [CONTRIBUTING](CONTRIBUTING.md).
+
 ## Licença
 
 [MIT](LICENSE). Power BI é marca da Microsoft; este projeto não tem vínculo com a Microsoft.

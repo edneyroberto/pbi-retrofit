@@ -6,6 +6,8 @@ Thanks for helping. Contributions in English or Portuguese are welcome.
 What to work on: see the [roadmap](ROADMAP.md) ([português](ROADMAP.pt-BR.md)). Open or comment on an
 issue before starting something big, so two people do not build the same thing.
 
+Everyone whose pull request is merged is credited in the *Contributors* section of both READMEs.
+
 ## The one rule
 
 **Never commit a real report**, not even a small one, not even "without data". A PBIP holds server

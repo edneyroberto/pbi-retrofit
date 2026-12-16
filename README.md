@@ -154,6 +154,16 @@ runs it.
   is not converted.
 - The preview is a wireframe, not the real rendering. Always check the result in Power BI Desktop.
 
+## Contributors
+
+Thank you to everyone who helps pbi-retrofit grow:
+
+- [@VENKATESH7569](https://github.com/VENKATESH7569): audit checks for slicers synced on some pages
+  only ([#23](https://github.com/edneyroberto/pbi-retrofit/pull/23)) and for buttons without an action ([#24](https://github.com/edneyroberto/pbi-retrofit/pull/24)).
+
+Want to help? Pick an item in the [roadmap](https://github.com/edneyroberto/pbi-retrofit/blob/main/ROADMAP.md) and read
+[CONTRIBUTING](https://github.com/edneyroberto/pbi-retrofit/blob/main/CONTRIBUTING.md).
+
 ## License
 
 [MIT](https://github.com/edneyroberto/pbi-retrofit/blob/main/LICENSE). Power BI is a trademark of Microsoft; this project is not affiliated with Microsoft.
